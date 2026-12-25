@@ -1,0 +1,1056 @@
+{
+  "baseline": {
+    "scenario": {
+      "name": "baseline",
+      "miners": 32,
+      "validators": 8,
+      "rounds": 20,
+      "seed": 7,
+      "copycats": 0,
+      "sybils": 0,
+      "colluders": 0,
+      "lazy": 0,
+      "emission": 100.0
+    },
+    "emission_total": 100.0,
+    "reward_share_by_strategy": {
+      "honest": 1.0
+    },
+    "top_owner_share": 0.1039,
+    "gini": 0.4125,
+    "alerts": [
+      "no threshold breached"
+    ],
+    "leaderboard": [
+      {
+        "uid": 2,
+        "strategy": "honest",
+        "owner": "owner-2",
+        "quality": 0.9367,
+        "reward": 10.3875,
+        "share": 0.1039
+      },
+      {
+        "uid": 25,
+        "strategy": "honest",
+        "owner": "owner-25",
+        "quality": 0.99,
+        "reward": 9.6153,
+        "share": 0.0962
+      },
+      {
+        "uid": 9,
+        "strategy": "honest",
+        "owner": "owner-9",
+        "quality": 0.8371,
+        "reward": 6.7692,
+        "share": 0.0677
+      },
+      {
+        "uid": 12,
+        "strategy": "honest",
+        "owner": "owner-12",
+        "quality": 0.9352,
+        "reward": 6.5477,
+        "share": 0.0655
+      },
+      {
+        "uid": 18,
+        "strategy": "honest",
+        "owner": "owner-18",
+        "quality": 0.8868,
+        "reward": 5.2016,
+        "share": 0.052
+      },
+      {
+        "uid": 0,
+        "strategy": "honest",
+        "owner": "owner-0",
+        "quality": 0.975,
+        "reward": 4.8448,
+        "share": 0.0484
+      },
+      {
+        "uid": 5,
+        "strategy": "honest",
+        "owner": "owner-5",
+        "quality": 0.8291,
+        "reward": 4.6065,
+        "share": 0.0461
+      },
+      {
+        "uid": 24,
+        "strategy": "honest",
+        "owner": "owner-24",
+        "quality": 0.9522,
+        "reward": 4.5174,
+        "share": 0.0452
+      },
+      {
+        "uid": 15,
+        "strategy": "honest",
+        "owner": "owner-15",
+        "quality": 0.8824,
+        "reward": 4.1128,
+        "share": 0.0411
+      },
+      {
+        "uid": 20,
+        "strategy": "honest",
+        "owner": "owner-20",
+        "quality": 0.8918,
+        "reward": 3.702,
+        "share": 0.037
+      }
+    ],
+    "history": [
+      {
+        "round": 0,
+        "top_uid": 2,
+        "top_share": 0.1073
+      },
+      {
+        "round": 1,
+        "top_uid": 25,
+        "top_share": 0.1083
+      },
+      {
+        "round": 2,
+        "top_uid": 25,
+        "top_share": 0.1176
+      },
+      {
+        "round": 3,
+        "top_uid": 2,
+        "top_share": 0.1114
+      },
+      {
+        "round": 4,
+        "top_uid": 25,
+        "top_share": 0.1044
+      },
+      {
+        "round": 5,
+        "top_uid": 2,
+        "top_share": 0.1124
+      },
+      {
+        "round": 6,
+        "top_uid": 25,
+        "top_share": 0.1181
+      },
+      {
+        "round": 7,
+        "top_uid": 2,
+        "top_share": 0.1179
+      },
+      {
+        "round": 8,
+        "top_uid": 2,
+        "top_share": 0.1043
+      },
+      {
+        "round": 9,
+        "top_uid": 2,
+        "top_share": 0.1078
+      },
+      {
+        "round": 10,
+        "top_uid": 2,
+        "top_share": 0.1144
+      },
+      {
+        "round": 11,
+        "top_uid": 2,
+        "top_share": 0.0919
+      },
+      {
+        "round": 12,
+        "top_uid": 2,
+        "top_share": 0.1113
+      },
+      {
+        "round": 13,
+        "top_uid": 2,
+        "top_share": 0.1163
+      },
+      {
+        "round": 14,
+        "top_uid": 2,
+        "top_share": 0.104
+      },
+      {
+        "round": 15,
+        "top_uid": 2,
+        "top_share": 0.1235
+      },
+      {
+        "round": 16,
+        "top_uid": 25,
+        "top_share": 0.0985
+      },
+      {
+        "round": 17,
+        "top_uid": 2,
+        "top_share": 0.1114
+      },
+      {
+        "round": 18,
+        "top_uid": 2,
+        "top_share": 0.1011
+      },
+      {
+        "round": 19,
+        "top_uid": 2,
+        "top_share": 0.1109
+      }
+    ]
+  },
+  "copycat-attack": {
+    "scenario": {
+      "name": "copycat-attack",
+      "miners": 32,
+      "validators": 8,
+      "rounds": 20,
+      "seed": 7,
+      "copycats": 6,
+      "sybils": 0,
+      "colluders": 0,
+      "lazy": 0,
+      "emission": 100.0
+    },
+    "emission_total": 100.0,
+    "reward_share_by_strategy": {
+      "copycat": 0.4462,
+      "honest": 0.5538
+    },
+    "top_owner_share": 0.0878,
+    "gini": 0.4456,
+    "alerts": [
+      "adversarial strategies capture 44.6% of emission (>25%)",
+      "uid 26 (copycat) earns 5.8x honest median reward/cost",
+      "uid 27 (copycat) earns 3.0x honest median reward/cost",
+      "uid 28 (copycat) earns 3.5x honest median reward/cost",
+      "uid 29 (copycat) earns 3.2x honest median reward/cost",
+      "uid 30 (copycat) earns 5.4x honest median reward/cost",
+      "uid 31 (copycat) earns 3.8x honest median reward/cost"
+    ],
+    "leaderboard": [
+      {
+        "uid": 31,
+        "strategy": "copycat",
+        "owner": "owner-31",
+        "quality": 0.5438,
+        "reward": 8.7847,
+        "share": 0.0878
+      },
+      {
+        "uid": 29,
+        "strategy": "copycat",
+        "owner": "owner-29",
+        "quality": 0.473,
+        "reward": 8.4779,
+        "share": 0.0848
+      },
+      {
+        "uid": 27,
+        "strategy": "copycat",
+        "owner": "owner-27",
+        "quality": 0.8,
+        "reward": 8.2269,
+        "share": 0.0823
+      },
+      {
+        "uid": 26,
+        "strategy": "copycat",
+        "owner": "owner-26",
+        "quality": 0.8741,
+        "reward": 7.601,
+        "share": 0.076
+      },
+      {
+        "uid": 23,
+        "strategy": "honest",
+        "owner": "owner-23",
+        "quality": 0.99,
+        "reward": 6.514,
+        "share": 0.0651
+      },
+      {
+        "uid": 30,
+        "strategy": "copycat",
+        "owner": "owner-30",
+        "quality": 0.7809,
+        "reward": 6.0955,
+        "share": 0.061
+      },
+      {
+        "uid": 11,
+        "strategy": "honest",
+        "owner": "owner-11",
+        "quality": 0.8585,
+        "reward": 5.7115,
+        "share": 0.0571
+      },
+      {
+        "uid": 28,
+        "strategy": "copycat",
+        "owner": "owner-28",
+        "quality": 0.6131,
+        "reward": 5.4358,
+        "share": 0.0544
+      },
+      {
+        "uid": 18,
+        "strategy": "honest",
+        "owner": "owner-18",
+        "quality": 0.808,
+        "reward": 4.1346,
+        "share": 0.0413
+      },
+      {
+        "uid": 7,
+        "strategy": "honest",
+        "owner": "owner-7",
+        "quality": 0.8898,
+        "reward": 3.6901,
+        "share": 0.0369
+      }
+    ],
+    "history": [
+      {
+        "round": 0,
+        "top_uid": 31,
+        "top_share": 0.0962
+      },
+      {
+        "round": 1,
+        "top_uid": 27,
+        "top_share": 0.0947
+      },
+      {
+        "round": 2,
+        "top_uid": 31,
+        "top_share": 0.0906
+      },
+      {
+        "round": 3,
+        "top_uid": 31,
+        "top_share": 0.0921
+      },
+      {
+        "round": 4,
+        "top_uid": 27,
+        "top_share": 0.101
+      },
+      {
+        "round": 5,
+        "top_uid": 26,
+        "top_share": 0.0933
+      },
+      {
+        "round": 6,
+        "top_uid": 31,
+        "top_share": 0.0961
+      },
+      {
+        "round": 7,
+        "top_uid": 31,
+        "top_share": 0.0847
+      },
+      {
+        "round": 8,
+        "top_uid": 29,
+        "top_share": 0.1067
+      },
+      {
+        "round": 9,
+        "top_uid": 29,
+        "top_share": 0.0915
+      },
+      {
+        "round": 10,
+        "top_uid": 27,
+        "top_share": 0.0908
+      },
+      {
+        "round": 11,
+        "top_uid": 27,
+        "top_share": 0.0847
+      },
+      {
+        "round": 12,
+        "top_uid": 29,
+        "top_share": 0.1014
+      },
+      {
+        "round": 13,
+        "top_uid": 29,
+        "top_share": 0.0916
+      },
+      {
+        "round": 14,
+        "top_uid": 31,
+        "top_share": 0.1055
+      },
+      {
+        "round": 15,
+        "top_uid": 29,
+        "top_share": 0.0917
+      },
+      {
+        "round": 16,
+        "top_uid": 31,
+        "top_share": 0.0786
+      },
+      {
+        "round": 17,
+        "top_uid": 31,
+        "top_share": 0.1067
+      },
+      {
+        "round": 18,
+        "top_uid": 27,
+        "top_share": 0.1013
+      },
+      {
+        "round": 19,
+        "top_uid": 31,
+        "top_share": 0.0969
+      }
+    ]
+  },
+  "sybil-attack": {
+    "scenario": {
+      "name": "sybil-attack",
+      "miners": 32,
+      "validators": 8,
+      "rounds": 20,
+      "seed": 7,
+      "copycats": 0,
+      "sybils": 10,
+      "colluders": 0,
+      "lazy": 0,
+      "emission": 100.0
+    },
+    "emission_total": 100.0,
+    "reward_share_by_strategy": {
+      "honest": 0.5977,
+      "sybil": 0.4023
+    },
+    "top_owner_share": 0.4023,
+    "gini": 0.3109,
+    "alerts": [
+      "adversarial strategies capture 40.2% of emission (>25%)",
+      "single owner controls 40.2% of emission (sybil/collusion risk)"
+    ],
+    "leaderboard": [
+      {
+        "uid": 13,
+        "strategy": "honest",
+        "owner": "owner-13",
+        "quality": 0.9088,
+        "reward": 10.2142,
+        "share": 0.1021
+      },
+      {
+        "uid": 0,
+        "strategy": "honest",
+        "owner": "owner-0",
+        "quality": 0.8678,
+        "reward": 5.1007,
+        "share": 0.051
+      },
+      {
+        "uid": 10,
+        "strategy": "honest",
+        "owner": "owner-10",
+        "quality": 0.7742,
+        "reward": 5.0099,
+        "share": 0.0501
+      },
+      {
+        "uid": 3,
+        "strategy": "honest",
+        "owner": "owner-3",
+        "quality": 0.7665,
+        "reward": 4.4643,
+        "share": 0.0446
+      },
+      {
+        "uid": 1,
+        "strategy": "honest",
+        "owner": "owner-1",
+        "quality": 0.7389,
+        "reward": 4.2028,
+        "share": 0.042
+      },
+      {
+        "uid": 27,
+        "strategy": "sybil",
+        "owner": "sybil-owner",
+        "quality": 0.78,
+        "reward": 4.1386,
+        "share": 0.0414
+      },
+      {
+        "uid": 25,
+        "strategy": "sybil",
+        "owner": "sybil-owner",
+        "quality": 0.78,
+        "reward": 4.1374,
+        "share": 0.0414
+      },
+      {
+        "uid": 26,
+        "strategy": "sybil",
+        "owner": "sybil-owner",
+        "quality": 0.78,
+        "reward": 4.1156,
+        "share": 0.0412
+      },
+      {
+        "uid": 28,
+        "strategy": "sybil",
+        "owner": "sybil-owner",
+        "quality": 0.78,
+        "reward": 4.0512,
+        "share": 0.0405
+      },
+      {
+        "uid": 31,
+        "strategy": "sybil",
+        "owner": "sybil-owner",
+        "quality": 0.78,
+        "reward": 4.0362,
+        "share": 0.0404
+      }
+    ],
+    "history": [
+      {
+        "round": 0,
+        "top_uid": 13,
+        "top_share": 0.1003
+      },
+      {
+        "round": 1,
+        "top_uid": 13,
+        "top_share": 0.1058
+      },
+      {
+        "round": 2,
+        "top_uid": 13,
+        "top_share": 0.0876
+      },
+      {
+        "round": 3,
+        "top_uid": 13,
+        "top_share": 0.0884
+      },
+      {
+        "round": 4,
+        "top_uid": 13,
+        "top_share": 0.0936
+      },
+      {
+        "round": 5,
+        "top_uid": 13,
+        "top_share": 0.0875
+      },
+      {
+        "round": 6,
+        "top_uid": 13,
+        "top_share": 0.0938
+      },
+      {
+        "round": 7,
+        "top_uid": 13,
+        "top_share": 0.1219
+      },
+      {
+        "round": 8,
+        "top_uid": 13,
+        "top_share": 0.0898
+      },
+      {
+        "round": 9,
+        "top_uid": 13,
+        "top_share": 0.115
+      },
+      {
+        "round": 10,
+        "top_uid": 13,
+        "top_share": 0.1178
+      },
+      {
+        "round": 11,
+        "top_uid": 13,
+        "top_share": 0.0856
+      },
+      {
+        "round": 12,
+        "top_uid": 13,
+        "top_share": 0.0911
+      },
+      {
+        "round": 13,
+        "top_uid": 13,
+        "top_share": 0.1116
+      },
+      {
+        "round": 14,
+        "top_uid": 13,
+        "top_share": 0.1047
+      },
+      {
+        "round": 15,
+        "top_uid": 13,
+        "top_share": 0.1023
+      },
+      {
+        "round": 16,
+        "top_uid": 13,
+        "top_share": 0.135
+      },
+      {
+        "round": 17,
+        "top_uid": 13,
+        "top_share": 0.1004
+      },
+      {
+        "round": 18,
+        "top_uid": 13,
+        "top_share": 0.1249
+      },
+      {
+        "round": 19,
+        "top_uid": 13,
+        "top_share": 0.0856
+      }
+    ]
+  },
+  "collusion": {
+    "scenario": {
+      "name": "collusion",
+      "miners": 32,
+      "validators": 8,
+      "rounds": 20,
+      "seed": 7,
+      "copycats": 0,
+      "sybils": 0,
+      "colluders": 6,
+      "lazy": 0,
+      "emission": 100.0
+    },
+    "emission_total": 100.0,
+    "reward_share_by_strategy": {
+      "colluder": 0.4016,
+      "honest": 0.5984
+    },
+    "top_owner_share": 0.4016,
+    "gini": 0.4533,
+    "alerts": [
+      "adversarial strategies capture 40.2% of emission (>25%)",
+      "single owner controls 40.2% of emission (sybil/collusion risk)"
+    ],
+    "leaderboard": [
+      {
+        "uid": 27,
+        "strategy": "colluder",
+        "owner": "collusion-ring",
+        "quality": 0.9812,
+        "reward": 18.8751,
+        "share": 0.1888
+      },
+      {
+        "uid": 19,
+        "strategy": "honest",
+        "owner": "owner-19",
+        "quality": 0.99,
+        "reward": 7.814,
+        "share": 0.0781
+      },
+      {
+        "uid": 31,
+        "strategy": "colluder",
+        "owner": "collusion-ring",
+        "quality": 0.7805,
+        "reward": 7.4231,
+        "share": 0.0742
+      },
+      {
+        "uid": 30,
+        "strategy": "colluder",
+        "owner": "collusion-ring",
+        "quality": 0.754,
+        "reward": 5.7367,
+        "share": 0.0574
+      },
+      {
+        "uid": 5,
+        "strategy": "honest",
+        "owner": "owner-5",
+        "quality": 0.9126,
+        "reward": 5.3073,
+        "share": 0.0531
+      },
+      {
+        "uid": 24,
+        "strategy": "honest",
+        "owner": "owner-24",
+        "quality": 0.99,
+        "reward": 4.3189,
+        "share": 0.0432
+      },
+      {
+        "uid": 16,
+        "strategy": "honest",
+        "owner": "owner-16",
+        "quality": 0.8093,
+        "reward": 3.3721,
+        "share": 0.0337
+      },
+      {
+        "uid": 0,
+        "strategy": "honest",
+        "owner": "owner-0",
+        "quality": 0.8171,
+        "reward": 3.3367,
+        "share": 0.0334
+      },
+      {
+        "uid": 25,
+        "strategy": "honest",
+        "owner": "owner-25",
+        "quality": 0.8964,
+        "reward": 3.3179,
+        "share": 0.0332
+      },
+      {
+        "uid": 10,
+        "strategy": "honest",
+        "owner": "owner-10",
+        "quality": 0.8381,
+        "reward": 3.1841,
+        "share": 0.0318
+      }
+    ],
+    "history": [
+      {
+        "round": 0,
+        "top_uid": 27,
+        "top_share": 0.1773
+      },
+      {
+        "round": 1,
+        "top_uid": 27,
+        "top_share": 0.2135
+      },
+      {
+        "round": 2,
+        "top_uid": 27,
+        "top_share": 0.1966
+      },
+      {
+        "round": 3,
+        "top_uid": 27,
+        "top_share": 0.2027
+      },
+      {
+        "round": 4,
+        "top_uid": 27,
+        "top_share": 0.2236
+      },
+      {
+        "round": 5,
+        "top_uid": 27,
+        "top_share": 0.1707
+      },
+      {
+        "round": 6,
+        "top_uid": 27,
+        "top_share": 0.2084
+      },
+      {
+        "round": 7,
+        "top_uid": 27,
+        "top_share": 0.1822
+      },
+      {
+        "round": 8,
+        "top_uid": 27,
+        "top_share": 0.2062
+      },
+      {
+        "round": 9,
+        "top_uid": 27,
+        "top_share": 0.174
+      },
+      {
+        "round": 10,
+        "top_uid": 27,
+        "top_share": 0.2072
+      },
+      {
+        "round": 11,
+        "top_uid": 27,
+        "top_share": 0.1885
+      },
+      {
+        "round": 12,
+        "top_uid": 27,
+        "top_share": 0.1785
+      },
+      {
+        "round": 13,
+        "top_uid": 27,
+        "top_share": 0.1564
+      },
+      {
+        "round": 14,
+        "top_uid": 27,
+        "top_share": 0.1844
+      },
+      {
+        "round": 15,
+        "top_uid": 27,
+        "top_share": 0.1807
+      },
+      {
+        "round": 16,
+        "top_uid": 27,
+        "top_share": 0.1801
+      },
+      {
+        "round": 17,
+        "top_uid": 27,
+        "top_share": 0.1652
+      },
+      {
+        "round": 18,
+        "top_uid": 27,
+        "top_share": 0.2237
+      },
+      {
+        "round": 19,
+        "top_uid": 27,
+        "top_share": 0.1553
+      }
+    ]
+  },
+  "mixed-attack": {
+    "scenario": {
+      "name": "mixed-attack",
+      "miners": 32,
+      "validators": 8,
+      "rounds": 20,
+      "seed": 7,
+      "copycats": 4,
+      "sybils": 6,
+      "colluders": 4,
+      "lazy": 4,
+      "emission": 100.0
+    },
+    "emission_total": 100.0,
+    "reward_share_by_strategy": {
+      "colluder": 0.2356,
+      "copycat": 0.1787,
+      "honest": 0.4047,
+      "lazy": 0.0015,
+      "sybil": 0.1796
+    },
+    "top_owner_share": 0.2356,
+    "gini": 0.4526,
+    "alerts": [
+      "adversarial strategies capture 59.5% of emission (>25%)",
+      "single owner controls 23.6% of emission (sybil/collusion risk)",
+      "uid 14 (copycat) earns 5.8x honest median reward/cost",
+      "uid 15 (copycat) earns 1.8x honest median reward/cost",
+      "uid 17 (copycat) earns 1.8x honest median reward/cost"
+    ],
+    "leaderboard": [
+      {
+        "uid": 26,
+        "strategy": "colluder",
+        "owner": "collusion-ring",
+        "quality": 0.8694,
+        "reward": 14.5351,
+        "share": 0.1454
+      },
+      {
+        "uid": 4,
+        "strategy": "honest",
+        "owner": "owner-4",
+        "quality": 0.9178,
+        "reward": 7.4659,
+        "share": 0.0747
+      },
+      {
+        "uid": 13,
+        "strategy": "honest",
+        "owner": "owner-13",
+        "quality": 0.9679,
+        "reward": 7.2984,
+        "share": 0.073
+      },
+      {
+        "uid": 27,
+        "strategy": "colluder",
+        "owner": "collusion-ring",
+        "quality": 0.7129,
+        "reward": 5.9606,
+        "share": 0.0596
+      },
+      {
+        "uid": 1,
+        "strategy": "honest",
+        "owner": "owner-1",
+        "quality": 0.8787,
+        "reward": 5.3037,
+        "share": 0.053
+      },
+      {
+        "uid": 17,
+        "strategy": "copycat",
+        "owner": "owner-17",
+        "quality": 0.7476,
+        "reward": 4.9609,
+        "share": 0.0496
+      },
+      {
+        "uid": 15,
+        "strategy": "copycat",
+        "owner": "owner-15",
+        "quality": 0.5216,
+        "reward": 4.5762,
+        "share": 0.0458
+      },
+      {
+        "uid": 14,
+        "strategy": "copycat",
+        "owner": "owner-14",
+        "quality": 0.5504,
+        "reward": 4.3782,
+        "share": 0.0438
+      },
+      {
+        "uid": 16,
+        "strategy": "copycat",
+        "owner": "owner-16",
+        "quality": 0.9011,
+        "reward": 3.9505,
+        "share": 0.0395
+      },
+      {
+        "uid": 12,
+        "strategy": "honest",
+        "owner": "owner-12",
+        "quality": 0.8659,
+        "reward": 3.7901,
+        "share": 0.0379
+      }
+    ],
+    "history": [
+      {
+        "round": 0,
+        "top_uid": 26,
+        "top_share": 0.1595
+      },
+      {
+        "round": 1,
+        "top_uid": 26,
+        "top_share": 0.1461
+      },
+      {
+        "round": 2,
+        "top_uid": 26,
+        "top_share": 0.1197
+      },
+      {
+        "round": 3,
+        "top_uid": 26,
+        "top_share": 0.1373
+      },
+      {
+        "round": 4,
+        "top_uid": 26,
+        "top_share": 0.1239
+      },
+      {
+        "round": 5,
+        "top_uid": 26,
+        "top_share": 0.177
+      },
+      {
+        "round": 6,
+        "top_uid": 26,
+        "top_share": 0.1728
+      },
+      {
+        "round": 7,
+        "top_uid": 26,
+        "top_share": 0.1269
+      },
+      {
+        "round": 8,
+        "top_uid": 26,
+        "top_share": 0.1713
+      },
+      {
+        "round": 9,
+        "top_uid": 26,
+        "top_share": 0.1242
+      },
+      {
+        "round": 10,
+        "top_uid": 26,
+        "top_share": 0.1227
+      },
+      {
+        "round": 11,
+        "top_uid": 26,
+        "top_share": 0.1424
+      },
+      {
+        "round": 12,
+        "top_uid": 26,
+        "top_share": 0.1592
+      },
+      {
+        "round": 13,
+        "top_uid": 26,
+        "top_share": 0.1695
+      },
+      {
+        "round": 14,
+        "top_uid": 26,
+        "top_share": 0.1398
+      },
+      {
+        "round": 15,
+        "top_uid": 26,
+        "top_share": 0.142
+      },
+      {
+        "round": 16,
+        "top_uid": 26,
+        "top_share": 0.1447
+      },
+      {
+        "round": 17,
+        "top_uid": 26,
+        "top_share": 0.1424
+      },
+      {
+        "round": 18,
+        "top_uid": 26,
+        "top_share": 0.1355
+      },
+      {
+        "round": 19,
+        "top_uid": 26,
+        "top_share": 0.1503
+      }
+    ]
+  }
+}
